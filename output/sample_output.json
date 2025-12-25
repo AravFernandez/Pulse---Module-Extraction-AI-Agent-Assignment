@@ -1,0 +1,72 @@
+[
+  {
+    "module": "About",
+    "description": "Our mission: democratize publishing, the freedom to build, the freedom to change, and the freedom to share.",
+    "submodules": {
+      "Our Story": "WordPress started in 2003 as a fork of b2/cafelog, evolving into the platform of choice for over 43% of all sites, supported by a community of skilled developers, designers, and bloggers.",
+      "Our Mission": "WordPress is designed for everyone, emphasizing accessibility, performance, security, and ease of use, driven by an open-source community collaborating to democratize publishing.",
+      "The Four Freedoms": "WordPress is licensed under the General Public License (GPLv2 or later), providing freedoms to run, study, redistribute, and distribute modified versions of the program.",
+      "The Technology": "Learn about WordPress, where it\u2019s been, and where it\u2019s going.",
+      "The Details": "Dive into the background details, like the GPL and other policies.",
+      "The People": "Learn about the community, how we get along and show our pride."
+    }
+  },
+  {
+    "module": "Blocks",
+    "description": "Visual components for content and layout in WordPress.",
+    "submodules": {
+      "Media Blocks": "Blocks for handling various media types like audio, cover, file, gallery, image, and video.",
+      "Text Blocks": "Basic blocks for creating main text content such as paragraphs and headings.",
+      "Design Blocks": "Layout blocks for structural elements like Group, Row, Stack, Buttons, and Columns.",
+      "Embed Blocks": "Blocks for embedding content from external sources.",
+      "Widget Blocks": "Blocks available for use as widgets, including Archives and Calendar.",
+      "Theme Blocks": "Blocks for applying theme-specific elements in block themes and custom templates.",
+      "Block Editor": "The visual editor for inserting, transforming, styling, and arranging blocks.",
+      "Block Patterns": "Collections of blocks that can be inserted as pre-designed layouts.",
+      "Custom Blocks": "Guidelines and tools for creating new, custom blocks."
+    }
+  },
+  {
+    "module": "Community",
+    "description": "Learn about the people, discussions, contributions, and gatherings that form the WordPress community.",
+    "submodules": {
+      "Forums": "Community-based support forums for discussion and help with WordPress topics.",
+      "Get Involved": "Opportunities and teams for contributing to the WordPress project in various capacities (e.g., core, design, documentation).",
+      "Events": "Information on WordPress Meetups, WordCamps, and other global gatherings for community members to connect and collaborate.",
+      "Education": "Programs and initiatives aimed at empowering new WordPress creators and fostering contributions to the open-source ecosystem.",
+      "People of WordPress": "A series highlighting individual members and their diverse contributions to the WordPress community."
+    }
+  },
+  {
+    "module": "Developer Resources",
+    "description": "/The freedom to build",
+    "submodules": {
+      "Block Editor": "Create the building blocks of WordPress.",
+      "Themes": "Learn how to build your own themes.",
+      "Plugins": "Dive into the world of plugin authoring.",
+      "Common APIs": "Explore APIs in the software and the ecosystem.",
+      "Advanced Administration": "Dig into the technical side of site management.",
+      "WordPress Playground": "Run WordPress entirely in your browser.",
+      "Code reference": "Read through the codebase documentation.",
+      "REST API": "Start creating your own apps with WordPress.",
+      "Run WP-CLI Commands": "Accelerate your workflow managing WordPress.",
+      "Coding Standards": "Ensure your code is up to date.",
+      "Developer Blog": "Catch up on the latest news from the Developer Blog.",
+      "Documentation Contributor Handbook": "Help document WordPress.",
+      "Contribute to WordPress": "Start contributing to core."
+    }
+  },
+  {
+    "module": "Documentation",
+    "description": "Information and guides on how to use, install, maintain, and develop with WordPress.",
+    "submodules": {
+      "WordPress overview": "Learn about WordPress and its community.",
+      "Where to start?": "Learn how to get started with WordPress.",
+      "FAQs": "A list of common WordPress questions from the community.",
+      "About WordPress": "Learn more about the WordPress project and its history.",
+      "Technical guides": "Learn how to install WordPress and keep it secure and healthy.",
+      "Support guides": "Get to know how to publish with WordPress.",
+      "Get more help": "Resources for additional support, developer documentation, and contributing to documentation."
+    }
+  }
+]
