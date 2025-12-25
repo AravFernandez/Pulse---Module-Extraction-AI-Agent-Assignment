@@ -108,7 +108,7 @@ def consolidate_modules(module_lists):
 
     final = set()
 
-    # 🔒 Normalize input shape
+    # Normalize input shape
     if isinstance(module_lists, list) and all(isinstance(x, str) for x in module_lists):
         module_lists = [module_lists]
 
